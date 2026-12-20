@@ -116,6 +116,7 @@ Full GUI virtual desktops that an agent drives with screenshots and clicks, rath
 - [Simular](https://www.simular.ai): A cloud computer shared by existing coding agents (Claude Code, Codex, Cursor, ChatGPT) over one remote MCP server.
 - [Cyberdesk](https://cyberdesk.io): Open-source virtual desktops on KubeVirt, self-hostable on any Kubernetes cluster.
 - [Computer Use Cloud](https://computeruse.run): A managed Linux desktop and browser in one sandbox, with a Python SDK and model-agnostic agent support.
+- [ReMynd](https://remyndai.com): macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Mobile OS sandboxes
 
