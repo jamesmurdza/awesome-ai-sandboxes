@@ -173,6 +173,7 @@ Open-source sandbox platforms you run and operate yourself:
 - [Qbox](https://qbox.sh): A self-hosted Firecracker platform whose Python SDK mirrors E2B's shape.
 - [PillDrops](https://pilldrops.com): Self-hostable KVM microVM code-execution API.
 - [nono](https://github.com/lukehinds/nono): Kernel-enforced capability sandboxing with Landlock on Linux and Seatbelt on macOS, no containers or VMs required.
+- [HighClaws](https://highclaws.com/): Open-source cloud sandboxes for Hermes agents on Proxmox, with web console, shared browser, automatic backups and multi-tenant billing.
 
 ## Local-first
 
