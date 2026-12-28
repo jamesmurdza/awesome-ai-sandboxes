@@ -64,6 +64,7 @@ Hosted, pay-as-you-go sandbox services built specifically for AI agents:
 - [LangSmith Sandboxes](https://docs.langchain.com/langsmith/sandboxes): Snapshot-and-fork sandboxes tied to the LangSmith platform and Deep Agents SDK. Private preview.
 - [Perplexity Sandbox API](https://docs.perplexity.ai/docs/agent-api/tools/sandbox): An isolated container tool inside Perplexity's Agent API, with no access to raw API keys or secrets.
 - [Bunny Sandbox](https://bunny.net/magic-containers/sandbox): Disposable gVisor sandboxes from Bunny's Magic Containers, with an agent pre-installed.
+- [Sandcovery](https://www.sandcovery.com/sandbox-router): A hosted sandbox router that picks a provider by price, start time or uptime. Pay with credits or use your own provider keys at 0% markup.
 
 ## App platforms with sandboxes
 
