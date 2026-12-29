@@ -78,6 +78,7 @@ Hosted, pay-as-you-go sandbox services built specifically for AI agents:
 - [StateSet Sandbox](https://docs.stateset.com): Self-hosted Kubernetes infrastructure with four selectable isolation runtimes (container, gVisor, Firecracker microVM or Kata/QEMU, gVisor by default), bundled with Claude Code and the StateSet CLI for commerce and inventory agents.
 - [Cyqle](https://cyqle.in): Cloud Linux desktops for agents, with a free tier and API.
 - [Kedge](https://kedge.dev): Per-sandbox dedicated Linux-kernel VMs with millisecond scale-to-zero resume, forkable with memory and filesystem intact, bundled with a globally replicated SQLite database.
+- [BlazeBox](https://blazebox.ai): Firecracker microVMs that start warm from template snapshots and pause with memory kept, plus Kata Containers for sandboxes started from container images. Every sandbox gets its own kernel, with per-domain outbound rules. Works with OpenSandbox's SDKs and CLI.
 
 ## App platforms with sandboxes
 
