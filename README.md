@@ -232,3 +232,4 @@ Lightweight sandbox runtimes that run directly on your own machine:
 - [VibeBox](https://vibebox.robcholz.com/): Per-project Linux microVM for coding agents on Apple Silicon Macs, with allowlisted mounts.
 - [VibeKit](https://vibekit.sh): Runs Claude Code, Codex or Gemini in isolated Docker containers, with sensitive data redaction and observability built in. Works fully offline.
 - [LibreSBX](https://github.com/lirazsiri/libresbx): Local microVMs on Apple silicon Macs and Linux. Coding agents work on a copy of your Git project and return commits for review.
+- [Lazaret](https://lazaret-vm.org): Local Linux microVMs for Claude Code, on Linux and Apple silicon Macs. No network card; new domains prompt on the host.
