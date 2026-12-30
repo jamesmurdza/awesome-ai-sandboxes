@@ -36,6 +36,7 @@ Hosted, pay-as-you-go sandbox services built specifically for AI agents:
 - [CodeSandbox](https://codesandbox.io): VM snapshots from a long-running product. Now owned by Together.
 - [Superserve](https://www.superserve.ai): Durable Firecracker microVMs that pause indefinitely and resume instantly.
 - [Runloop](https://runloop.ai): MicroVM devboxes on a custom bare-metal hypervisor, booting in under two seconds from cached blueprints. Built-in benchmarks such as SWE-bench. GPU blueprints available.
+- [ChronoVM](https://chronovm.com): Live Linux 6.12 KVM microVMs built for parallel agent swarms with ~2.75 ms 4-vCPU SMP RAM+disk forks, 50 ms 3-way Merkle merge, live zero-reboot CPU/RAM scaling, Tier-0 Wasm isolates, $0/hr HITL freeze, and a remote MCP server.
 - [Tangle](https://tangle.tools/services/sandbox): Docker containers by default, with Firecracker or hardware TEEs as options.
 - [Freestyle](https://freestyle.sh): Micro-VMs on its own Rust KVM hypervisor. Can clone a running VM's memory without pausing it.
 - [Upstash Box](https://upstash.com/box): Agent sandbox from Upstash. Not the same product as [Boat](https://boat.dev), formerly Box by Ascii.
